@@ -2,3 +2,6 @@ implementation 'com.karumi:dexter:4.2.0'
 Add local jar to maven project: mvn install:install-file "-Dfile=D:\UILib\dist\UILib.jar" "-DgroupId=ui.components" "-DartifactId=ui" "-Dversion=1.0" "-Dpackaging=jar"
 https://androidcrown.com/android-material-design-library-android/
 https://github.com/thanhtoan1196/awesome-android-ui
+https://github.com/codepath/android_guides/wiki/Must-Have-Libraries
+https://github.com/amitshekhariitbhu/awesome-android-complete-reference
+https://github.com/JStumpp/awesome-android
