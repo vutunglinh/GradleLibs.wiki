@@ -9,3 +9,5 @@ https://github.com/JStumpp/awesome-android
 https://medium.com/pongploydev/top-android-libraries-february-2018-for-android-developer-library-github-2a111b756c62
 Tools generate icon:
 https://www.appicon.co/#image-sets
+Animation Layouts:
+https://github.com/skydoves/TransformationLayout
